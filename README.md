@@ -1,9 +1,7 @@
 <div align="center">
 
-<!-- Bannière automatique dynamique (modifiable) -->
 <img src="https://vercel.app" width="100%" />
 
-<!-- Badges de statut -->
 ![Ouvert aux opportunités](https://shields.io)
 ![Focus](https://shields.io)
 ![Business](https://shields.io)
@@ -30,8 +28,6 @@
 | **Langages** | ![Python](https://shields.io) ![JavaScript](https://shields.io) ![HTML5](https://shields.io) ![CSS3](https://shields.io) |
 | **IA & Data** | ![ChatGPT / LLMs](https://shields.io) |
 | **Outils** | ![Git](https://shields.io) ![GitHub](https://shields.io) ![VS Code](https://shields.io) |
-
-*(Astuce : gardez uniquement les langages que vous utilisez vraiment dans cette liste.)*
 
 ---
 
