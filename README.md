@@ -25,8 +25,7 @@
 
 | Catégorie | Technologies & Outils |
 | :--- | :--- |
-| **Langages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
-) ![JavaScript](https://shields.io) ![HTML5](https://shields.io) ![CSS3](https://shields.io) |
+| **Langages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://shields.io) ![HTML5](https://shields.io) ![CSS3](https://shields.io) |
 | **IA & Data** | ![ChatGPT / LLMs](https://shields.io) |
 | **Outils** | ![Git](https://shields.io) ![GitHub](https://shields.io) ![VS Code](https://shields.io) |
 
